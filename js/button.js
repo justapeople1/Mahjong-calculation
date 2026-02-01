@@ -863,7 +863,7 @@ function counting(){
     !flower_one.checked && !flower_two.checked && !flower_three.checked && !flower_four.checked) {
     count += 1;
     result += "無花一番\n";
-  } else if(pos.value === "1"){
+  } else if(pos.value === "31"){
     if (flower_one.checked && flower_1.checked){
       count += 2;
       result += "孖一兩番\n";
@@ -871,7 +871,7 @@ function counting(){
       count += 1;
       result += "正花一番\n";
     }
-  } else if (pos.value === "2"){
+  } else if (pos.value === "32"){
     if (flower_two.checked && flower_2.checked){
       count += 2;
       result += "孖二兩番\n";
@@ -879,7 +879,7 @@ function counting(){
       count += 1;
       result += "正花一番\n";
     }
-  } else if (pos.value === "3"){
+  } else if (pos.value === "33"){
     if (flower_three.checked && flower_3.checked){
       count += 2;
       result += "孖三兩番\n";
@@ -887,7 +887,7 @@ function counting(){
       count += 1;
       result += "正花一番\n";
     }
-  } else if (pos.value === "4"){
+  } else if (pos.value === "34"){
     if (flower_four.checked && flower_4.checked){
       count += 2;
       result += "孖四兩番\n";
